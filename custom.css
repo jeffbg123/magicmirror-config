@@ -1,0 +1,307 @@
+/* ==========================================================================
+   MagicMirror² - Modern Living Room "Midnight Bento" Theme
+   ========================================================================== */
+
+:root {
+  --bg-base: #05070c;
+  --bg-glow: #0c1322;
+  --card-bg: rgba(22, 31, 48, 0.92);
+  --card-border: rgba(255, 255, 255, 0.13);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --accent: #38bdf8;
+  --radius: 16px;
+  --gap: 16px;
+  --color-background: #05070c;
+}
+
+/* 1. Fullscreen Canvas */
+html {
+  background: radial-gradient(circle at 18% 15%, var(--bg-glow) 0%, var(--bg-base) 68%);
+  background-color: var(--bg-base);
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: var(--text-primary);
+  cursor: none;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+body {
+  background: transparent;
+  background-color: transparent;
+  margin: 24px;
+  width: calc(100% - 48px);
+  height: calc(100% - 48px);
+  overflow: hidden;
+  font-family: inherit;
+  color: var(--text-primary);
+}
+
+/* 2. Region Column Sizing (3-Column Bento Grid) */
+.region.left,
+.region.top.left,
+.region.bottom.left {
+  width: 33vw;
+  max-width: 33vw;
+  min-width: 320px;
+}
+
+.region.center,
+.region.top.center,
+.region.middle.center,
+.region.bottom.center {
+  width: 36vw;
+  max-width: 36vw;
+  left: 53.5%;
+  transform: translateX(-50%);
+}
+
+.region.middle.center {
+  top: 46%;
+  transform: translate(-50%, -50%);
+}
+
+.region.right,
+.region.top.right,
+.region.bottom.right {
+  width: 23vw;
+  max-width: 23vw;
+  min-width: 250px;
+}
+
+/* 3. Card Styling for All Visible Modules */
+.module {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  margin-bottom: var(--gap);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+/* Remove card chrome from invisible/helper/alert modules */
+.module.alert,
+.module.calendar,
+.module.MMM-CustomElementTime,
+.module.updatenotification {
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  box-shadow: none;
+}
+
+.module-header {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+
+/* 4. Clock Card (Top Right) */
+.module.clock {
+  text-align: right;
+  padding: 20px 22px;
+}
+
+.clock .date {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--accent);
+  letter-spacing: 0.02em;
+  margin-bottom: 6px;
+}
+
+.clock .time {
+  font-size: 2.9rem;
+  font-weight: 700;
+  line-height: 1.05;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.clock .time sup,
+.clock .time .dimmed {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-left: 3px;
+}
+
+/* 5. Weather Cards (Bottom Right) */
+.region.right .module {
+  padding: 10px 16px;
+  margin-bottom: 10px;
+}
+
+.region.bottom.right .module.weather {
+  padding: 10px 16px;
+}
+
+.weather .normal.medium,
+.weather .large {
+  color: var(--text-primary);
+}
+
+.weather .large {
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.weather .dimmed {
+  color: var(--text-secondary);
+}
+
+.weather table.small {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.78rem;
+  line-height: 1.25;
+}
+
+.weather table.small tr td {
+  padding: 2px 4px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.weather table.small tr:last-child td {
+  border-bottom: none;
+}
+
+/* 6. Family Agenda (Left Column - MMM-CalendarExt3Agenda) */
+.module.MMM-CalendarExt3Agenda {
+  max-height: calc(100vh - 52px);
+  overflow: hidden;
+}
+
+.CX3A {
+  font-size: 16px !important;
+  line-height: 1.35 !important;
+  width: 100%;
+  min-width: 0 !important;
+  color: var(--text-primary);
+}
+
+/* Hide noisy raw calendar descriptions & full street addresses */
+.CX3A .agenda .event .description,
+.CX3A .agenda .event .location,
+.CX3A .event .description,
+.CX3A .event .location {
+  display: none !important;
+}
+
+.CX3A .day {
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.CX3A .day:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.CX3A .dayHeader {
+  font-size: 0.85em;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.CX3A .event {
+  padding: 3px 0;
+  border-bottom: none !important;
+}
+
+.CX3A .event .time {
+  font-size: 0.82em;
+  color: var(--text-secondary);
+}
+
+.CX3A .event .title {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+/* 7. Photo Slideshow (Middle Center) */
+.module.MMM-ImageSlideshow {
+  width: fit-content;
+  max-width: 100%;
+  padding: 10px;
+  margin: 0 auto var(--gap) auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.MMM-ImageSlideshow img {
+  width: auto !important;
+  height: auto !important;
+  max-width: 100%;
+  max-height: 44vh;
+  object-fit: contain;
+  image-orientation: from-image; /* Fixes sideways EXIF phone photos */
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* 8. Countdowns (Bottom Center - MMM-CountEvents) */
+.module.MMM-CountEvents {
+  padding: 14px 18px;
+}
+
+.MMM-CountEvents ul.CE {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.MMM-CountEvents ul.CE li {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 6px 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.MMM-CountEvents ul.CE li .title {
+  font-size: 0.95em;
+  color: var(--text-primary);
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.MMM-CountEvents ul.CE li .output {
+  color: var(--accent);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* 9. Trello (Top Center) */
+.module.MMM-Trello {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  padding: 12px 18px;
+}
