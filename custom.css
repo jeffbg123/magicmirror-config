@@ -203,24 +203,30 @@ body {
   display: none !important;
 }
 
-.CX3A .day {
-  padding-bottom: 8px;
-  margin-bottom: 8px;
+.CX3A .agenda .cell:not(.today) {
+  font-size: 0.85em;
+  opacity: 0.9;
+  padding: 4px 4px 8px 4px;
+  margin-bottom: 6px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.07);
 }
 
-.CX3A .day:last-child {
+.CX3A .agenda .cell:last-child {
   border-bottom: none;
   margin-bottom: 0;
 }
 
-.CX3A .dayHeader {
-  font-size: 0.85em;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--accent);
-  margin-bottom: 4px;
+.CX3A .agenda .cell.today {
+  font-size: 1.18em;
+  background: rgba(56, 189, 248, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+}
+
+.CX3A .agenda .cell.today .cellHeaderMain * {
+  font-weight: 800;
 }
 
 .CX3A .event {
