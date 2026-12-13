@@ -96,24 +96,24 @@ body {
 }
 
 .module-header {
-  font-size: 0.78rem;
+  font-size: 0.92rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--text-secondary);
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   padding-bottom: 8px;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 /* 4. Clock Card (Top Right) */
 .module.clock {
   text-align: right;
-  padding: 20px 22px;
+  padding: 18px 20px;
 }
 
 .clock .date {
-  font-size: 1.05rem;
+  font-size: 1.3rem;
   font-weight: 500;
   color: var(--accent);
   letter-spacing: 0.02em;
@@ -121,7 +121,7 @@ body {
 }
 
 .clock .time {
-  font-size: 2.9rem;
+  font-size: 3.5rem;
   font-weight: 700;
   line-height: 1.05;
   color: var(--text-primary);
@@ -130,7 +130,7 @@ body {
 
 .clock .time sup,
 .clock .time .dimmed {
-  font-size: 1rem;
+  font-size: 1.2rem;
   font-weight: 500;
   color: var(--text-secondary);
   margin-left: 3px;
@@ -151,8 +151,12 @@ body {
   color: var(--text-primary);
 }
 
+.weather .normal.medium {
+  font-size: 1.05rem;
+}
+
 .weather .large {
-  font-size: 2.2rem;
+  font-size: 2.8rem;
   font-weight: 700;
   line-height: 1.05;
 }
@@ -164,7 +168,7 @@ body {
 .weather table.small {
   width: 100%;
   border-collapse: collapse;
-  font-size: 0.78rem;
+  font-size: 0.92rem;
   line-height: 1.25;
 }
 
@@ -184,8 +188,8 @@ body {
 }
 
 .CX3A {
-  font-size: 16px !important;
-  line-height: 1.35 !important;
+  font-size: 20px !important;
+  line-height: 1.3 !important;
   width: 100%;
   min-width: 0 !important;
   color: var(--text-primary);
@@ -225,7 +229,7 @@ body {
 }
 
 .CX3A .event .time {
-  font-size: 0.82em;
+  font-size: 0.88em;
   color: var(--text-secondary);
 }
 
@@ -272,7 +276,7 @@ body {
 }
 
 .MMM-CountEvents ul.CE li {
-  font-size: 0.85rem;
+  font-size: 1.02rem;
   color: var(--text-secondary);
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.06);
@@ -299,9 +303,13 @@ body {
   white-space: nowrap;
 }
 
-/* 9. Trello (Top Center) */
+/* 9. Trello & Sports */
 .module.MMM-Trello {
-  font-size: 0.92rem;
+  font-size: 1.08rem;
   color: var(--text-secondary);
   padding: 12px 18px;
+}
+
+.module.MMM-MyScoreboard {
+  font-size: 1.02rem;
 }

@@ -145,7 +145,7 @@ let config = {
 				calendarSet: ["Jeff", "Family", "JeffJessy"],
 				sort: "date",
 				maximumNumberOfDays: 7,
-				fontSize: "16px",
+				fontSize: "20px",
 				useSymbol: true,
 				waitFetch: 30000,
 			}
