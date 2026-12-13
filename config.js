@@ -38,7 +38,7 @@ let config = {
 		// --- SPORTS SCOREBOARD ---
 		{
 			module: "MMM-MyScoreboard",
-			position: "top_center",
+			position: "top_right",
 			header: "Sports",
 			config: {
 				showLeagueSeparators: true,
@@ -113,7 +113,7 @@ let config = {
 			config: {
 				weatherProvider: "openmeteo",
 				type: "hourly",
-				maxEntries: 10,
+				maxEntries: 7,
 				showPrecipitationProbability: true,
 				fade: false,
 				lat: 41.9213, // Chicago
@@ -127,7 +127,7 @@ let config = {
 			config: {
 				weatherProvider: "openmeteo",
 				type: "forecast",
-				maxNumberOfDays: 4,
+				maxNumberOfDays: 3,
 				fade: false,
 				lat: 41.9213, // Chicago
 				lon: -87.6888

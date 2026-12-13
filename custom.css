@@ -61,7 +61,7 @@ body {
 }
 
 .region.middle.center {
-  top: 52%;
+  top: 47%;
   transform: translate(-50%, -50%);
 }
 
@@ -109,19 +109,19 @@ body {
 /* 4. Clock Card (Top Right) */
 .module.clock {
   text-align: right;
-  padding: 18px 20px;
+  padding: 12px 18px;
 }
 
 .clock .date {
-  font-size: 1.3rem;
+  font-size: 1.2rem;
   font-weight: 500;
   color: var(--accent);
   letter-spacing: 0.02em;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 
 .clock .time {
-  font-size: 3.5rem;
+  font-size: 3.1rem;
   font-weight: 700;
   line-height: 1.05;
   color: var(--text-primary);
@@ -270,7 +270,7 @@ body {
   width: auto !important;
   height: auto !important;
   max-width: 100%;
-  max-height: 36vh;
+  max-height: 48vh;
   object-fit: contain;
   image-orientation: from-image; /* Fixes sideways EXIF phone photos */
   border-radius: 10px;
