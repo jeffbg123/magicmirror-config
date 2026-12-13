@@ -45,32 +45,32 @@ body {
 .region.left,
 .region.top.left,
 .region.bottom.left {
-  width: 33vw;
-  max-width: 33vw;
-  min-width: 320px;
+  width: 36vw;
+  max-width: 36vw;
+  min-width: 340px;
 }
 
 .region.center,
 .region.top.center,
 .region.middle.center,
 .region.bottom.center {
-  width: 36vw;
-  max-width: 36vw;
-  left: 53.5%;
+  width: 35vw;
+  max-width: 35vw;
+  left: 55.5%;
   transform: translateX(-50%);
 }
 
 .region.middle.center {
-  top: 46%;
+  top: 47%;
   transform: translate(-50%, -50%);
 }
 
 .region.right,
 .region.top.right,
 .region.bottom.right {
-  width: 23vw;
-  max-width: 23vw;
-  min-width: 250px;
+  width: 24vw;
+  max-width: 24vw;
+  min-width: 260px;
 }
 
 /* 3. Card Styling for All Visible Modules */
@@ -183,8 +183,11 @@ body {
 
 /* 6. Family Agenda (Left Column - MMM-CalendarExt3Agenda) */
 .module.MMM-CalendarExt3Agenda {
+  min-height: calc(100vh - 52px);
   max-height: calc(100vh - 52px);
   overflow: hidden;
+  display: flex;
+  flex-direction: column;
 }
 
 .CX3A {
@@ -259,7 +262,7 @@ body {
   width: auto !important;
   height: auto !important;
   max-width: 100%;
-  max-height: 44vh;
+  max-height: 48vh;
   object-fit: contain;
   image-orientation: from-image; /* Fixes sideways EXIF phone photos */
   border-radius: 10px;
