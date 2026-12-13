@@ -193,9 +193,17 @@ body {
 .CX3A {
   font-size: 20px !important;
   line-height: 1.3 !important;
-  width: 100%;
+  width: 100% !important;
+  max-width: 100% !important;
   min-width: 0 !important;
   color: var(--text-primary);
+}
+
+.CX3A .agenda {
+  max-height: none !important;
+  overflow-y: visible !important;
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
 }
 
 /* Hide noisy raw calendar descriptions & full street addresses */

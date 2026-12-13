@@ -115,6 +115,7 @@ let config = {
 				type: "hourly",
 				maxEntries: 10,
 				showPrecipitationProbability: true,
+				fade: false,
 				lat: 41.9213, // Chicago
 				lon: -87.6888
 			}
@@ -127,6 +128,7 @@ let config = {
 				weatherProvider: "openmeteo",
 				type: "forecast",
 				maxNumberOfDays: 4,
+				fade: false,
 				lat: 41.9213, // Chicago
 				lon: -87.6888
 			}
