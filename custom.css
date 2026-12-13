@@ -61,7 +61,7 @@ body {
 }
 
 .region.middle.center {
-  top: 47%;
+  top: 52%;
   transform: translate(-50%, -50%);
 }
 
@@ -215,10 +215,10 @@ body {
 }
 
 .CX3A .agenda .cell:not(.today) {
-  font-size: 0.85em;
+  font-size: 0.8em;
   opacity: 0.9;
-  padding: 4px 4px 8px 4px;
-  margin-bottom: 6px;
+  padding: 3px 4px 6px 4px;
+  margin-bottom: 5px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.07);
 }
 
@@ -270,7 +270,7 @@ body {
   width: auto !important;
   height: auto !important;
   max-width: 100%;
-  max-height: 48vh;
+  max-height: 36vh;
   object-fit: contain;
   image-orientation: from-image; /* Fixes sideways EXIF phone photos */
   border-radius: 10px;

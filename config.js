@@ -38,7 +38,7 @@ let config = {
 		// --- SPORTS SCOREBOARD ---
 		{
 			module: "MMM-MyScoreboard",
-			position: "top_right",
+			position: "top_center",
 			header: "Sports",
 			config: {
 				showLeagueSeparators: true,
