@@ -61,7 +61,7 @@ body {
 }
 
 .region.middle.center {
-  top: 47%;
+  top: 53%;
   transform: translate(-50%, -50%);
 }
 
@@ -270,7 +270,7 @@ body {
   width: auto !important;
   height: auto !important;
   max-width: 100%;
-  max-height: 48vh;
+  max-height: 35vh;
   object-fit: contain;
   image-orientation: from-image; /* Fixes sideways EXIF phone photos */
   border-radius: 10px;
@@ -320,11 +320,55 @@ body {
   white-space: nowrap;
 }
 
-/* 9. Trello & Sports */
+/* 9. Trello, Daily Countdowns & Sports */
 .module.MMM-Trello {
   font-size: 1.08rem;
   color: var(--text-secondary);
   padding: 12px 18px;
+}
+
+.module.MMM-DailyCountdowns {
+  padding: 12px 18px;
+}
+
+.MMM-DailyCountdowns ul.DC {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.MMM-DailyCountdowns ul.DC li {
+  font-size: 0.96rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 6px 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.MMM-DailyCountdowns .dc-label {
+  color: var(--text-primary);
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.MMM-DailyCountdowns .dc-remaining {
+  color: var(--accent);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.MMM-DailyCountdowns .dc-empty {
+  font-size: 0.96rem;
+  color: var(--text-secondary);
 }
 
 .module.MMM-MyScoreboard {

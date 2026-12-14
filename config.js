@@ -169,6 +169,23 @@ let config = {
 			}
 		},
 
+		// --- DAILY TIMED COUNTDOWNS ---
+		{
+			module: "MMM-DailyCountdowns",
+			position: "top_center",
+			header: "Today's Milestones",
+			config: {
+				events: [
+					{ title: "Leave for School", time: "07:45", days: [1, 2, 3, 4, 5] },
+					{ title: "Lunch", time: "12:00" },
+					{ title: "Snack", time: "15:00" },
+					{ title: "Dinner", time: "18:00" },
+					{ title: "Bedtime", time: "19:40" },
+					{ title: "Bed", time: "20:00" }
+				]
+			}
+		},
+
 		// --- PHOTO SLIDESHOW ---
 		{
 			module: "MMM-ImageSlideshow",
